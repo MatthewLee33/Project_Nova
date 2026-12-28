@@ -1,0 +1,77 @@
+/*---- header ----- */
+header{
+    background-color:#03685E;
+    position:relative;
+    height: 14vw;
+}
+
+header::before{
+    content: "";
+    position:absolute;
+    background: #F2CB6B;
+    height: 0.6vw;
+    width: 100%;
+    top:8vw;
+}
+.icon{
+   top: 0.8vw;
+   left: 14vw;
+   position: absolute;
+   width:12vw;
+   height:12vw;
+   border-radius:50%;
+   z-index: 2;
+   background-color:#E1EEEC;
+}
+
+nav {
+    position: absolute;
+    display: flex;
+    gap:1.4vw;
+    left: 38vw;
+    /* Come back later! */
+
+}
+
+nav a {
+    font-size:2.4vw;
+    font-family:cursive;
+    color: #EEEEEE;
+    background-color:#03685E;
+    border:0.5vw solid #F2CB6B;
+    box-sizing:border-box;
+    border-radius:0 0 4vw 4vw;
+    border-top:none;
+    text-decoration: none;
+    height: 12vw;
+    width: 12vw;
+    display: flex;
+    align-items: center; /*centers up and down*/
+    justify-content: center; /*centers left and right*/
+}
+
+/*---- body ----- */
+body{
+    background-color: #FEF4DF;
+}
+
+.intro {
+    width: 60vw;
+    height: 100vh;
+}
+
+h1 { 
+    font-size: 6vw;
+    color:#6CD5C3;
+    font-family: "Playwrite NZ", cursive;
+    
+    position: absolute;
+    top: 14vw;
+    left: 48vw;
+    margin: 0;
+}
+
+
+
+
+
